@@ -22,4 +22,20 @@ function atm(){
         return "Account closed";
     }
 
+               if(choice==="1"){
+
+            }
     };
+        else if(choice==="2"){
+        balance 
+    }
+    else if(choice==="3"){
+
+    }
+    else if(choice==="4"){
+
+    }
+    else if(choice==="5"){
+
+    }
+    else ()

@@ -1,36 +1,31 @@
 function ATM(){
     const Name = "John"
-    const balance = 1000,
-    const loggedIn = true,
-    while (Name+loggedIn) {
-    const choice message = parseFloat(prompt(
-            "Select a choice 1.) See balance 2.) Make a deposit 3.) Make a withrawl 4.) Get account name 5.) Exit";)
-            if(choice==="1"){
-
-            }
-    );
-    else if(choice==="2"){
-        balance 
-    }
-    else if(choice==="3"){
-
-    }
-    else if(choice==="4"){
-
-    }
-    else if(choice==="5"){
-
-    }
-    else ()
+    let balance = 1000;
+    let loggedIn = true;
+    while (loggedIn) {
+    const choice = parseFloat(prompt(
+            "Select a choice 1.) See balance 2.) Make a deposit 3.) Make a withrawal 4.) Get account name 5.) Exit"));
 
     
-    switch (message) {
-        case 1:
-        case 2:
-        case 3:
-        case 4:
-        case 5:
+        switch (choice) {
+            case 1:
+                console.log("See balance");
+                break;
+            case 2:
+                console.log("Make a deposit");
+                break;
+            case 3:
+                console.log("Make a withrawl");
+                break;
+            case 4:
+                console.log("Get account name");
+                break;
+            case 5:
+                loggedIn = false;
+                console.log("Logging out");
+                break;
+        }
     }
 }
 
-
+ATM();

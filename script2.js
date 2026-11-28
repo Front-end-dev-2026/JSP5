@@ -1,15 +1,25 @@
-function atm() {
-    const message = parseFloat(
-        prompt(
-            "Select a choice 1.) See balance 2.) Make a deposit 3.) Make a withrawl 4.) Get account name 5.) Exit"
-        )
-    );
-
-    switch (message) {
-        case 1:
-        case 2:
-        case 3:
-        case 4:
-        case 5:
-    }
+function atm(){
+    let balance
+    let running 
 }
+
+    
+       deposit(input) {
+        return this.balance += input;
+    },
+
+    withdrawal(output) {
+        return this.balance -= output;
+    },
+
+    accountError() {
+        if (this.accountName !== "John") 
+        return "Account error";
+    },
+
+    exitAccount() {
+        if (this.accountOpen === false) 
+        return "Account closed";
+    }
+
+    };

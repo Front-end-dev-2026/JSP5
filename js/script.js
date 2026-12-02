@@ -1,10 +1,33 @@
 function ATM(){
-    const Name = "John"
-    let balance = 1000;
     let loggedIn = true;
+
+    const account = {
+        accountName: "John",
+        balance: 1000,
+    
+        deposit(input) {
+            this.balance += input;
+
+        },
+        withdrawal(output) {
+            this.balance -= output;
+
+        },
+        accountError() {
+            console.log("error")
+
+        },
+        exitAccount() {
+            loggedIn = false;
+            console.log("Logging out");
+
+        },
+    };    
+
     while (loggedIn) {
-    const choice = parseFloat(prompt(
-            "Select a choice 1.) See balance 2.) Make a deposit 3.) Make a withrawal 4.) Get account name 5.) Exit"));
+        const choice = parseFloat(prompt(
+            "Select a choice 1.) See balance 2.) Make a deposit 3.) Make a withrawl 4.) Get account name 5.) Exit"
+        ));
 
     
         switch (choice) {

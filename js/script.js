@@ -4,7 +4,7 @@ function ATM(){
         accountName: "John",
         balance: 1000,
 
-        seeBalance(amount) {
+        seeBalance() {
             return this.balance;
         },
     

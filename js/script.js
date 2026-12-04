@@ -1,16 +1,15 @@
 function ATM(){
     let loggedIn = true;
-
     const account = {
         accountName: "John",
         balance: 1000,
     
-        deposit(input) {
-            this.balance += input;
+        deposit(amount) {
+            this.balance += amount;
 
         },
-        withdrawal(output) {
-            this.balance -= output;
+        withdrawal(amount) {
+            this.balance -= amount;
 
         },
         accountError() {
@@ -35,9 +34,17 @@ function ATM(){
                 console.log("See balance");
                 break;
             case 2:
+                const amount = Number(prompt("Enter amount"));
+                if (Number.isNaN(amount)) {
+                    console.log("Enter amount")
+                }
                 console.log("Make a deposit");
                 break;
             case 3:
+                const amount = Number(prompt("Enter amount"));
+                if (Number.isNaN(amount)) {
+                    console.log("Enter a number");
+                }
                 console.log("Make a withrawl");
                 break;
             case 4:
@@ -46,6 +53,9 @@ function ATM(){
             case 5:
                 loggedIn = false;
                 console.log("Logging out");
+                break;
+            default:
+                console.log("Invalid choice. Enter a number")
                 break;
         }
     }

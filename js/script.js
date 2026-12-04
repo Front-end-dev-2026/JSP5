@@ -3,6 +3,10 @@ function ATM(){
     const account = {
         accountName: "John",
         balance: 1000,
+
+        seeBalance(amount) {
+            return this.balance;
+        },
     
         deposit(amount) {
             this.balance += amount;
@@ -31,34 +35,36 @@ function ATM(){
     
         switch (choice) {
             case 1:
-                console.log("See balance");
+                console.log(account.seeBalance());
                 break;
             case 2:
+                account.deposit(); {
                 const amount = Number(prompt("Enter amount"));
-                if (Number.isNaN(amount)) {
+                if (Number.isNaN(amount)) 
                     console.log("Enter amount")
                 }
                 console.log("Make a deposit");
                 break;
             case 3:
+                account.withdrawal(); {
                 const amount = Number(prompt("Enter amount"));
-                if (Number.isNaN(amount)) {
+                if (Number.isNaN(amount)) 
                     console.log("Enter a number");
                 }
                 console.log("Make a withrawl");
                 break;
             case 4:
-                console.log("Get account name");
+                console.log(account.accountName);
                 break;
             case 5:
-                loggedIn = false;
-                console.log("Logging out");
+                account.exitAccount() 
                 break;
             default:
+                account.accountError(); 
                 console.log("Invalid choice. Enter a number")
                 break;
         }
     }
 }
 
-ATM();
+ATM(); 
